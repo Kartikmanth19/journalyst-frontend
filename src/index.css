@@ -1,0 +1,17 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #e5e7eb;
+}
+.dashboard-container h1 {
+  font-size: 2.5em;
+  margin-bottom: 1em;
+  color: #2563eb;
+}
+.metrics-grid {
+  margin-bottom: 1.5em;
+}
+@media (max-width: 800px) {
+  .metrics-grid {
+    flex-direction: column;
+  }
+}
